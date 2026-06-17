@@ -1,0 +1,17 @@
+  0x00007ffa97154fc8srcscan starts
+ERROR: cannot open Verilog file 'D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/CPU.v' (SORT-1002)
+ERROR: cannot open Verilog file 'D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/CPU.v' (VERI-1517)
+INFO: analyzing module datapath_top (VERI-9002)
+INFO: analyzing module ALU (VERI-9002)
+INFO: analyzing module Control_Unit (VERI-9002)
+INFO: analyzing module RegisterFile (VERI-9002)
+INFO: analyzing module ImmGen (VERI-9002)
+INFO: analyzing module branch_logic (VERI-9002)
+INFO: analyzing module data_mem (VERI-9002)
+INFO: analyzing module instr_mem (VERI-9002)
+INFO: analyzing module mux_pcsrc (VERI-9002)
+INFO: analyzing module pc (VERI-9002)
+INFO: analyzing module pc_add4 (VERI-9002)
+INFO: analyzing module pc_target (VERI-9002)
+INFO: analyzing module riscv_cpu (VERI-9002)
+srcscan exits with return value 0

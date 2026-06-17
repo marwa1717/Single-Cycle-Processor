@@ -1,0 +1,7 @@
+Running: xsim.dir/mux_pcsrc_tb_behav/xsimk.exe -simmode gui -wdb mux_pcsrc_tb_behav.wdb -simrunnum 0 -socket 55314
+Design successfully loaded
+Design Loading Memory Usage: 11016 KB (Peak: 11016 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 12004 KB (Peak: 12004 KB)
+Simulation CPU Usage: 93 ms

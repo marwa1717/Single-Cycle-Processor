@@ -1,0 +1,72 @@
+srcscan starts
+ERROR: cannot open Verilog file 'D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/CPU.v' (SORT-1002)
+ERROR: cannot open Verilog file 'D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/lenovo/Project_CSCI311/Project_CSCI311.srcs/sim_1/new/Control_Unit_tb.v' (SORT-1002)
+INFO: analyzing module ALU (VERI-9002)
+INFO: analyzing module ALU_tb (VERI-9002)
+ERROR: cannot open Verilog file 'D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/CPU.v' (VERI-1517)
+INFO: analyzing module Control_Unit (VERI-9002)
+ERROR: cannot open Verilog file 'D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/lenovo/Project_CSCI311/Project_CSCI311.srcs/sim_1/new/Control_Unit_tb.v' (VERI-1517)
+INFO: analyzing module RegisterFile (VERI-9002)
+INFO: analyzing module ImmGen (VERI-9002)
+INFO: analyzing module branch_logic (VERI-9002)
+INFO: analyzing module branch_logic_tb (VERI-9002)
+INFO: analyzing module data_mem (VERI-9002)
+INFO: analyzing module datapath_top (VERI-9002)
+INFO: analyzing module datapath_top_tb (VERI-9002)
+INFO: analyzing module instr_mem (VERI-9002)
+INFO: analyzing module mux_pcsrc (VERI-9002)
+INFO: analyzing module mux_pcsrc_tb (VERI-9002)
+INFO: analyzing module pc (VERI-9002)
+INFO: analyzing module pc1 (VERI-9002)
+INFO: analyzing module pc_add4 (VERI-9002)
+INFO: analyzing module pc_add4_tb (VERI-9002)
+INFO: analyzing module pc_target (VERI-9002)
+INFO: analyzing module pc_target_tb (VERI-9002)
+INFO: analyzing module pc_tb (VERI-9002)
+INFO: analyzing module riscv_cpu (VERI-9002)
+INFO: analyzing module tb_Task3 (VERI-9002)
+INFO: analyzing module tb_riscv_cpu1 (VERI-9002)
+INFO: analyzing module tb_tsp_cpu (VERI-9002)
+Listing tops:
+VeriTop library:xil_defaultlib mod:ALU_tb
+VeriTop library:xil_defaultlib mod:branch_logic_tb
+VeriTop library:xil_defaultlib mod:datapath_top_tb
+VeriTop library:xil_defaultlib mod:mux_pcsrc_tb
+VeriTop library:xil_defaultlib mod:pc1
+VeriTop library:xil_defaultlib mod:pc_add4_tb
+VeriTop library:xil_defaultlib mod:pc_target_tb
+VeriTop library:xil_defaultlib mod:pc_tb
+VeriTop library:xil_defaultlib mod:tb_Task3
+VeriTop library:xil_defaultlib mod:tb_riscv_cpu1
+VeriTop library:xil_defaultlib mod:tb_tsp_cpu
+END of tops
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/ALU_tb.v(3): INFO: compiling module 'ALU_tb_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/branch_logic_tb.v(22): INFO: compiling module 'branch_logic_tb_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/datapath_top_tb.v(23): INFO: compiling module 'datapath_top_tb_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/mux_pcsrc_tb.v(22): INFO: compiling module 'mux_pcsrc_tb_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/pc1.v(23): INFO: compiling module 'pc1_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/pc_add4_tb.v(23): INFO: compiling module 'pc_add4_tb_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/pc_target_tb.v(23): INFO: compiling module 'pc_target_tb_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/pc_tb.v(23): INFO: compiling module 'pc_tb_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/tb_Task3.v(23): INFO: compiling module 'tb_Task3_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/tb_riscv_cpu1.v(1): INFO: compiling module 'tb_riscv_cpu1_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/tb_tsp_cpu.v(10): INFO: compiling module 'tb_tsp_cpu_default' (VERI-1018)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/branch_logic_tb.v(32): ERROR: cannot find port 'branch' on this module (VERI-1010)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/branch_logic.v(26): INFO: 'branch_logic' is declared here (VERI-9035)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/branch_logic_tb.v(31): ERROR: cannot find port 'rs2' on this module (VERI-1010)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/branch_logic.v(26): INFO: 'branch_logic' is declared here (VERI-9035)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/branch_logic_tb.v(30): ERROR: cannot find port 'rs1' on this module (VERI-1010)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/branch_logic.v(26): INFO: 'branch_logic' is declared here (VERI-9035)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/pc_target_tb.v(32): ERROR: cannot find port 'pc4' on this module (VERI-1010)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/pc_target.v(23): INFO: 'pc_target' is declared here (VERI-9035)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/datapath_top.v(54): ERROR: cannot find port 'pc4' on this module (VERI-1010)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/pc_target.v(23): INFO: 'pc_target' is declared here (VERI-9035)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/datapath_top.v(64): ERROR: cannot find port 'branch' on this module (VERI-1010)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/branch_logic.v(26): INFO: 'branch_logic' is declared here (VERI-9035)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/datapath_top.v(63): ERROR: cannot find port 'rs2' on this module (VERI-1010)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/branch_logic.v(26): INFO: 'branch_logic' is declared here (VERI-9035)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/datapath_top.v(62): ERROR: cannot find port 'rs1' on this module (VERI-1010)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/branch_logic.v(26): INFO: 'branch_logic' is declared here (VERI-9035)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sim_1/new/branch_logic_tb.v(29): WARNING: port 'Jump' is not connected on this instance (VERI-2435)
+D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.srcs/sources_1/new/datapath_top.v(61): WARNING: port 'Jump' is not connected on this instance (VERI-2435)
+srcscan exits with return value 0

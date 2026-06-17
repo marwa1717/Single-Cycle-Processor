@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Jun 18 02:39:45 2026
+# Process ID         : 5768
+# Current directory  : D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent4784 D:\NU\Sophomore\NU_courses_second_term\CSCI311_computer_arch\Project\Final_Update\Final_Update\projectt_3\projectt_3\projectt_1\projectt_1.xpr
+# Log file           : D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/vivado.log
+# Journal file       : D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1\vivado.jou
+# Running On         : DESKTOP-9LRFVKV
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13650HX
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16873 MB
+# Swap memory        : 7247 MB
+# Total Virtual      : 24121 MB
+# Available Virtual  : 8691 MB
+#-----------------------------------------------------------
+sstart_guioopen_project D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.xpruupdate_compile_order -fileset sources_1
+

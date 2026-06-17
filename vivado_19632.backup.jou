@@ -1,0 +1,48 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun May 24 01:00:12 2026
+# Process ID         : 19632
+# Current directory  : D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent2020 D:\NU\Sophomore\NU_courses_second_term\CSCI311_computer_arch\Project\Final_Update\Final_Update\projectt_3\projectt_3\projectt_1\projectt_1.xpr
+# Log file           : D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/vivado.log
+# Journal file       : D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1\vivado.jou
+# Running On         : DESKTOP-9LRFVKV
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13650HX
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16873 MB
+# Swap memory        : 8954 MB
+# Total Virtual      : 25827 MB
+# Available Virtual  : 5258 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/projectt_1.xpr
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_riscv_cpu1 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+open_wave_config D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/pc_tb_behav.wcfg
+source tb_riscv_cpu1.tcl
+close_sim
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top ALU_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+open_wave_config D:/NU/Sophomore/NU_courses_second_term/CSCI311_computer_arch/Project/Final_Update/Final_Update/projectt_3/projectt_3/projectt_1/pc_tb_behav.wcfg
+source ALU_tb.tcl
+close_sim
